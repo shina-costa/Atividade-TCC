@@ -24,3 +24,9 @@ Depois disso, o usuário estará conectado à sua conta e poderá acessar suas i
 a leitura.
 * **Navegação:** Implementamos nomes intuitivos nos botões (ex: em vez de
 "OK", usamos "Salvar Alterações").
+
+
+### Progresso do Desenvolvimento
+*** Status das Rotas:** Se o usuário clicar em 'Cadastrar', o Controller valida os dados e chama a View de 'Sucesso'.
+*** Feedback ao Usúrio:** Adicione o efeito :hover para que o usuário saiba que o elemento é clicável.
+*** Dificuldade Técnicas:** Tive dificuldade em separar a lógica (JavaScript/PHP) do HTML. No começo eu misturava tudo no mesmo arquivo, o que deixava o código confuso. Depois percebi que é melhor deixar cada parte separada para organizar melhor.
